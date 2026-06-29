@@ -1,0 +1,11 @@
+# Dependencies (to prevent them from being uploaded if they reappear)
+node_modules/
+package-lock.json
+
+# WebdriverIO log and temporary files
+*.log
+.cache/
+
+# Local environment or IDE folders
+.vscode/
+.DS_Store
